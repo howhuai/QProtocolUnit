@@ -1,0 +1,45 @@
+# Qt Creator user files
+*.pro.user
+*.pro.user.*
+*.user
+*.user.*
+
+# Build directories
+build*/
+build_/
+debug/
+release/
+dist/
+
+# Output directories
+bin/
+bin-msvc/
+bin-mingw/
+
+# Generated files
+*.o
+*.obj
+*.moc
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+
+# Libraries and binaries
+*.dll
+*.exe
+*.lib
+*.a
+*.so
+*.dylib
+*.pdb
+
+# Logs
+log/
+logs/
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
